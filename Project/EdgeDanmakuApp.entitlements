@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+      EdgeDanmakuApp Entitlements
+
+      This app is intentionally NOT sandboxed because drag-and-drop file intake
+      requires access to arbitrary user-selected paths. Sandboxing would force
+      the use of NSOpenPanel for every file, which contradicts the direct-drop UX.
+
+      Hardened Runtime is enabled by default when signing with a Developer ID.
+      No additional runtime exceptions are required for the current feature set.
+
+      If future features require Apple Events, JIT, or library validation exceptions,
+      add the corresponding entitlement keys here and document why.
+    -->
+</dict>
+</plist>

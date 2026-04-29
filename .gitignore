@@ -1,0 +1,38 @@
+.DS_Store
+.build/
+DerivedData/
+*.xcuserdata
+*.swp
+
+# Local packaged artifacts
+EdgeDanmakuApp.app/
+*.dmg
+*.zip
+release-artifacts/
+scripts/
+
+# Local agent/runtime state
+.claude/
+runs/
+
+# Internal planning/orchestration artifacts
+CLAUDE-CODE-RUNBOOK.md
+THROUGHPUT-PLAN.md
+PLAN-BOOK.md
+PLANNING-STATUS.md
+task-brief.md
+project-intake.md
+prompt-refinement.md
+new-window-prompt.md
+throughput-briefs/
+
+# Keep public screenshots but exclude internal verification/design notes.
+Docs/*
+!Docs/screenshots/
+!Docs/screenshots/*.png
+
+# Early standalone spikes excluded from the SwiftPM target.
+App/Windowing/*Spike.swift
+
+# Unrelated local working files.
+婚恋*
